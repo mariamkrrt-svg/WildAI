@@ -1,0 +1,41 @@
+EDIT AND RUN AII
+
+1. Double-click Edit.bat to open this folder in Visual Studio Code.
+2. Double-click Start.bat to run the source code and open the app in your browser.
+   Keep the app's console window open while using it.
+3. Edit a .py file in VS Code and save it.
+4. Stop the app with Ctrl+C in its console, double-click Start.bat again,
+   and use the new browser tab. Its private address changes on each launch.
+
+You can also run from VS Code with Terminal > Run Build Task (Ctrl+Shift+B).
+Stop that task before starting another copy.
+
+FILES TO EXPLORE
+app.py       Browser interface (HTML, CSS and JavaScript in PAGE) and local server.
+persona.py   Research, local model prompts, summaries and research reports.
+anti.py      Planning, progress, reports and scheduling.
+browse.py    Chrome automation for searches, videos and AI websites.
+README.md    Full original project instructions.
+
+FIRST EDIT
+Find PAGE in app.py. Change a visible heading, save, stop and restart the app.
+
+LOCAL AI
+Open Ollama before using the AI features. The app's first step downloads models.
+Model downloads can be large; choose a model in the interface before downloading.
+You can open and edit the interface before any AI model is downloaded.
+Research reads personal browser/chat data; it starts only when you choose it.
+
+PYTHON ENVIRONMENT
+This copy uses .venv, created from the Python runtime bundled with Codex.
+No environment activation is required. If a future Codex update removes that
+runtime, install Python 3.10+ and recreate .venv, then install requirements.txt.
+
+TERMINAL COMMANDS (from this folder, in PowerShell)
+.\.venv\Scripts\python.exe app.py
+.\.venv\Scripts\python.exe persona.py --selftest
+.\.venv\Scripts\python.exe anti.py selftest
+.\.venv\Scripts\python.exe app.py --selftest
+
+This is your independent AII development folder on the Desktop.
+Original third-party copyright and permission notices are preserved in LICENSE.
